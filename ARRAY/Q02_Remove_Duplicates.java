@@ -1,6 +1,3 @@
-
-package ARRAY;
-
 import java.util.Scanner;
 
 public class Q02_Remove_Duplicates {
